@@ -1,0 +1,7 @@
+/.tools/
+/assets/source/
+/build/
+/app/.import/
+/app/export_presets.cfg
+__pycache__/
+*.py[cod]

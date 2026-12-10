@@ -1,0 +1,524 @@
+[
+ {
+  "id": "u21",
+  "group": "permanent",
+  "fdi": "21",
+  "title": "Верхний центральный резец",
+  "description": "Самый широкий резец. Коронка лопатообразная, режущий край прямой. Один конический корень.",
+  "size": [
+   0.878018319606781,
+   2.4000000953674316,
+   0.9994723200798035
+  ],
+  "triangles": 43000,
+  "source": "Maxillary Left Central Incisor",
+  "url": "https://sketchfab.com/3d-models/c8a7c2d9280d4c92bc651cfa1459866a",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u22",
+  "group": "permanent",
+  "fdi": "22",
+  "title": "Верхний боковой резец",
+  "description": "Меньше центрального, режущие углы закруглены. Один корень. Часто встречаются аномалии: шиловидная форма или отсутствие зуба.",
+  "size": [
+   0.842485785484314,
+   2.4000000953674316,
+   0.9490830302238464
+  ],
+  "triangles": 50216,
+  "source": "Maxillary Lateral Incisor",
+  "url": "https://sketchfab.com/3d-models/5e89ddbfc6454e2e8e09c645574b8932",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u23",
+  "group": "permanent",
+  "fdi": "23",
+  "title": "Верхний клык",
+  "description": "Самый длинный корень в зубном ряду. Режущий край образует один бугорок с двумя скатами. Участвует в клыковом ведении нижней челюсти.",
+  "size": [
+   0.7386325001716614,
+   2.4000000953674316,
+   0.8366445302963257
+  ],
+  "triangles": 90000,
+  "source": "Maxillary Canine",
+  "url": "https://sketchfab.com/3d-models/bd930c9b9da14f2a9a8c9b130b0e08a2",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u24",
+  "group": "permanent",
+  "fdi": "24",
+  "title": "Верхний первый премоляр",
+  "description": "Два бугорка — щёчный и нёбный. Обычно два корня (щёчный и нёбный) или раздвоенный корень.",
+  "size": [
+   1.100372552871704,
+   2.3999998569488525,
+   0.87943434715271
+  ],
+  "triangles": 52968,
+  "source": "Maxillary First Premolar",
+  "url": "https://sketchfab.com/3d-models/f9b48a29d34f4923b683433f030c5c70",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u25",
+  "group": "permanent",
+  "fdi": "25",
+  "title": "Верхний второй премоляр",
+  "description": "Щёчный и нёбный бугорки почти одинаковы. Как правило, один корень.",
+  "size": [
+   1.1124330759048462,
+   2.4000000953674316,
+   0.9313475489616394
+  ],
+  "triangles": 43600,
+  "source": "Maxillary Second Premolar",
+  "url": "https://sketchfab.com/3d-models/69f3142830064588b000b04bea0ee09f",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u26",
+  "group": "permanent",
+  "fdi": "26",
+  "title": "Верхний первый моляр",
+  "description": "Четыре бугорка, самый крупный — мезиально-нёбный. Три корня: два щёчных и нёбный.",
+  "size": [
+   1.3975836038589478,
+   2.3999998569488525,
+   1.3356915712356567
+  ],
+  "triangles": 57008,
+  "source": "Maxillary First Molar",
+  "url": "https://sketchfab.com/3d-models/e719a474ef7e4bd7abec508f85f1e984",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u26c",
+  "group": "permanent",
+  "fdi": "26",
+  "title": "Верхний первый моляр — бугорок Карабелли",
+  "description": "Вариант строения: дополнительный бугорок Карабелли на нёбной поверхности мезиально-нёбного бугорка.",
+  "size": [
+   1.232475996017456,
+   2.4000000953674316,
+   1.4448686838150024
+  ],
+  "triangles": 89999,
+  "source": "Maxillary First Molar with Cusp of Carabelli",
+  "url": "https://sketchfab.com/3d-models/9117c7a9bf0848f29bc4e85931697e7b",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u26m",
+  "group": "permanent",
+  "fdi": "26",
+  "title": "Верхний первый моляр — два канала",
+  "description": "Вариант строения с двумя каналами в мезиально-щёчном корне; учитывается при эндодонтическом лечении.",
+  "size": [
+   1.2323541641235352,
+   2.4000000953674316,
+   1.3842588663101196
+  ],
+  "triangles": 89999,
+  "source": "Maxillary First Molar with Two Root Canals",
+  "url": "https://sketchfab.com/3d-models/9481d0b5150b44f2bfbbb53b688cdf87",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u27",
+  "group": "permanent",
+  "fdi": "27",
+  "title": "Верхний второй моляр",
+  "description": "Меньше первого моляра; дистально-нёбный бугорок уменьшен или отсутствует. Три корня, часто сближенные.",
+  "size": [
+   1.4113316535949707,
+   2.4000000953674316,
+   1.2998692989349365
+  ],
+  "triangles": 56440,
+  "source": "Maxillary Second Molar",
+  "url": "https://sketchfab.com/3d-models/e035713849d1438791306e25235ac452",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "u28",
+  "group": "permanent",
+  "fdi": "28",
+  "title": "Верхний третий моляр",
+  "description": "Зуб мудрости. Форма очень вариабельна: бугорки и корни нередко сливаются.",
+  "size": [
+   1.4610869884490967,
+   2.3999998569488525,
+   1.3164983987808228
+  ],
+  "triangles": 50888,
+  "source": "Maxillary Third Molar",
+  "url": "https://sketchfab.com/3d-models/1b3c50ded70c4b6297d4526a733a9cf1",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l31",
+  "group": "permanent",
+  "fdi": "31",
+  "title": "Нижний центральный резец",
+  "description": "Самый маленький зуб постоянного прикуса. Узкая коронка, прямой режущий край, один уплощённый корень.",
+  "size": [
+   0.647478461265564,
+   2.4000000953674316,
+   1.034294843673706
+  ],
+  "triangles": 46200,
+  "source": "Mandibular Left Central Incisor",
+  "url": "https://sketchfab.com/3d-models/90dcbf474e5a4d97b8783b7eb2b9c4b7",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l32",
+  "group": "permanent",
+  "fdi": "32",
+  "title": "Нижний боковой резец",
+  "description": "Немного крупнее центрального. Один корень, уплощённый в мезиодистальном направлении.",
+  "size": [
+   0.6531872153282166,
+   2.4000000953674316,
+   1.0709432363510132
+  ],
+  "triangles": 48200,
+  "source": "Mandibular Left Lateral Incisor",
+  "url": "https://sketchfab.com/3d-models/00fa4f74e10b4769830bf60469c65e27",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l33",
+  "group": "permanent",
+  "fdi": "33",
+  "title": "Нижний клык",
+  "description": "Меньше и уже верхнего клыка. Один длинный корень, иногда раздвоенный.",
+  "size": [
+   0.7065090537071228,
+   2.3999998569488525,
+   0.8956136703491211
+  ],
+  "triangles": 55056,
+  "source": "Mandibular Left Canine",
+  "url": "https://sketchfab.com/3d-models/1082011ab5aa46bb96b2af6a02a4ec0c",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l34",
+  "group": "permanent",
+  "fdi": "34",
+  "title": "Нижний первый премоляр",
+  "description": "Крупный щёчный и маленький язычный бугорок. Один корень.",
+  "size": [
+   0.9281303882598877,
+   2.3999998569488525,
+   0.9059564471244812
+  ],
+  "triangles": 47264,
+  "source": "Mandibular First Premolar",
+  "url": "https://sketchfab.com/3d-models/935637a703dc49eb9eeec9b15a8a5c4c",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l35",
+  "group": "permanent",
+  "fdi": "35",
+  "title": "Нижний второй премоляр",
+  "description": "Два или три бугорка — язычный бугорок может быть разделён. Один корень.",
+  "size": [
+   0.941100537776947,
+   2.4000000953674316,
+   0.8490852117538452
+  ],
+  "triangles": 48016,
+  "source": "Mandibular Left Second Premolar",
+  "url": "https://sketchfab.com/3d-models/fe59fe04725446479bc1115bb12d0ad8",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l36",
+  "group": "permanent",
+  "fdi": "36",
+  "title": "Нижний первый моляр",
+  "description": "Пять бугорков: три щёчных и два язычных. Два корня — мезиальный и дистальный.",
+  "size": [
+   1.4410343170166016,
+   2.4000000953674316,
+   1.4462233781814575
+  ],
+  "triangles": 55184,
+  "source": "Mandibular First Molar",
+  "url": "https://sketchfab.com/3d-models/e1c919d6603846eca873154eeededdd6",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "l37",
+  "group": "permanent",
+  "fdi": "37",
+  "title": "Нижний второй моляр",
+  "description": "Четыре бугорка, фиссуры образуют крест. Два корня, более сближенные, чем у первого моляра.",
+  "size": [
+   1.3046138286590576,
+   2.4000000953674316,
+   1.2988030910491943
+  ],
+  "triangles": 54952,
+  "source": "Mandibular Second Molar",
+  "url": "https://sketchfab.com/3d-models/b77dcbc5052e4740b87cdb1964649742",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p61",
+  "group": "primary",
+  "fdi": "61",
+  "title": "Временный верхний центральный резец",
+  "description": "Коронка шире своей высоты; корень длинный относительно коронки.",
+  "size": [
+   0.9624167084693909,
+   2.3999998569488525,
+   0.7041203379631042
+  ],
+  "triangles": 21856,
+  "source": "Primary upper left central incisor (FDI 61)",
+  "url": "https://sketchfab.com/3d-models/608b92d539504e7c849b0bb5096301a1",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p62",
+  "group": "primary",
+  "fdi": "62",
+  "title": "Временный верхний боковой резец",
+  "description": "Меньше и уже временного центрального резца.",
+  "size": [
+   0.7109627723693848,
+   2.4000000953674316,
+   0.6575133800506592
+  ],
+  "triangles": 90000,
+  "source": "Primary upper left lateral incisor (FDI 62)",
+  "url": "https://sketchfab.com/3d-models/81ff650c0fe14c308c13fc3b4ffd7dc5",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p63",
+  "group": "primary",
+  "fdi": "63",
+  "title": "Временный верхний клык",
+  "description": "Острый бугорок, длинный корень.",
+  "size": [
+   0.8877512812614441,
+   2.4000000953674316,
+   0.6197019219398499
+  ],
+  "triangles": 15632,
+  "source": "Primary upper left canine (FDI 63)",
+  "url": "https://sketchfab.com/3d-models/905b91b732504abc8e0923c70cbe7efa",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p64",
+  "group": "primary",
+  "fdi": "64",
+  "title": "Временный верхний первый моляр",
+  "description": "Обычно три бугорка; три тонких, широко расходящихся корня.",
+  "size": [
+   1.2737125158309937,
+   2.4000000953674316,
+   1.701781153678894
+  ],
+  "triangles": 90000,
+  "source": "Primary upper left first molar (FDI 64)",
+  "url": "https://sketchfab.com/3d-models/3a097dbbf59b45e380452cc473c1136f",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p65",
+  "group": "primary",
+  "fdi": "65",
+  "title": "Временный верхний второй моляр",
+  "description": "По форме напоминает постоянный первый моляр, может иметь бугорок Карабелли. Три корня.",
+  "size": [
+   1.584707260131836,
+   2.3999998569488525,
+   1.7304997444152832
+  ],
+  "triangles": 90000,
+  "source": "Primary upper left second molar (FDI 65)",
+  "url": "https://sketchfab.com/3d-models/2a1f94a0b3c14ffea25adba6c4ad0c21",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p71",
+  "group": "primary",
+  "fdi": "71",
+  "title": "Временный нижний центральный резец",
+  "description": "Самый маленький временный зуб.",
+  "size": [
+   0.6834139227867126,
+   2.3999998569488525,
+   0.6209635138511658
+  ],
+  "triangles": 49792,
+  "source": "Primary lower left central incisor (FDI 71)",
+  "url": "https://sketchfab.com/3d-models/14f64de96c2b40bebaceb04ff582686f",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p72",
+  "group": "primary",
+  "fdi": "72",
+  "title": "Временный нижний боковой резец",
+  "description": "Немного крупнее временного центрального резца.",
+  "size": [
+   0.7059610486030579,
+   2.4000000953674316,
+   0.6157357096672058
+  ],
+  "triangles": 49792,
+  "source": "Primary lower left lateral Incisor (FDI 72)",
+  "url": "https://sketchfab.com/3d-models/5db37732979d42858a63835c448ae938",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p73",
+  "group": "primary",
+  "fdi": "73",
+  "title": "Временный нижний клык",
+  "description": "Коронка уже, чем у временного верхнего клыка.",
+  "size": [
+   0.7120051980018616,
+   2.4000000953674316,
+   0.5864546895027161
+  ],
+  "triangles": 62528,
+  "source": "Primary lower left canine (FDI 73)",
+  "url": "https://sketchfab.com/3d-models/7af5b4caf60f4453a4142b6845b9d898",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p74",
+  "group": "primary",
+  "fdi": "74",
+  "title": "Временный нижний первый моляр",
+  "description": "Своеобразная форма с выраженным мезиальным пришеечным валиком. Два корня.",
+  "size": [
+   1.4622646570205688,
+   2.3999998569488525,
+   1.1781774759292603
+  ],
+  "triangles": 90000,
+  "source": "Primary lower left first molar (FDI 74)",
+  "url": "https://sketchfab.com/3d-models/4b693b87f0504c5c8b507bf4b9360ad0",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "p75",
+  "group": "primary",
+  "fdi": "75",
+  "title": "Временный нижний второй моляр",
+  "description": "Пять бугорков, напоминает постоянный первый моляр. Два широко расходящихся корня — между ними лежит зачаток постоянного зуба.",
+  "size": [
+   1.5306867361068726,
+   2.4000000953674316,
+   1.3569114208221436
+  ],
+  "triangles": 89999,
+  "source": "Primary lower left second molar (FDI 75)",
+  "url": "https://sketchfab.com/3d-models/3499c29351e94e96b7b5983ab4bc1a23",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "set",
+  "group": "set",
+  "fdi": "",
+  "title": "Постоянный зубной ряд",
+  "description": "Полный постоянный прикус верхней и нижней челюсти.",
+  "size": [
+   2.3999998569488525,
+   1.4276782274246216,
+   1.7650704383850098
+  ],
+  "triangles": 60078,
+  "source": "Permanent Dentition",
+  "url": "https://sketchfab.com/3d-models/2f69d7b59c3e4a6a8bcae041bd8e591b",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ },
+ {
+  "id": "maxilla",
+  "group": "set",
+  "fdi": "",
+  "title": "Верхняя челюсть и нёбная кость",
+  "description": "Верхняя челюсть и нёбные кости с зубами верхнего ряда.",
+  "size": [
+   2.4000000953674316,
+   1.8986899852752686,
+   1.5013151168823242
+  ],
+  "triangles": 90000,
+  "source": "Maxilla and Palatine",
+  "url": "https://sketchfab.com/3d-models/15695c339e1743ae982879462280687b",
+  "licence": "CC BY 4.0",
+  "author": "University of Dundee, School of Dentistry",
+  "status": "draft"
+ }
+]
